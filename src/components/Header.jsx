@@ -86,6 +86,12 @@ function Header() {
             >
               {texts.navigation.item4}
             </Nav.Link>
+            <Nav.Link
+              href="/diario-terapia/"
+              className="navbar-link"
+            >
+              Diario-Terapia
+            </Nav.Link>
             <Nav.Item>
               <div className="language my-3  mt-lg-0">
                 <span className="px-2">

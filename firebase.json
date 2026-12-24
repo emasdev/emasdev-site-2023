@@ -24,6 +24,10 @@
     ],
     "rewrites": [
       {
+        "source": "/diario-terapia/**",
+        "destination": "/diario-terapia/index.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }
